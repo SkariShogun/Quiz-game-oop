@@ -214,94 +214,74 @@ void cvik_qt_1::loadQuestions() {
             questions.push_back(q);
         };
 
-    // 1 (správne B)
-    add("Partner žiada vaše heslá a pravidelne kontroluje telefón: „Len sa o teba starám.“\n"
-        "Partner demands your passwords and regularly checks your phone: \"I'm just caring.\"",
-        "Green flag: takto vyzerá starostlivosť / Green flag: this is what care looks like",
-        "Red flag: kontrola a nedostatok dôvery / Red flag: control and lack of trust",
-        "Neutrálne, každý je iný / Neutral, everyone is different",
-        "Green flag, ak to robí z lásky / Green flag if done out of love",
+    add("Your partner asks for your passwords and regularly checks your phone: \"I'm just caring.\"",
+        "Green flag: this is what care looks like",
+        "Red flag: control and lack of trust",
+        "Neutral, everyone is different",
+        "Green flag if done out of love",
         1);
 
-    // 2 (správne C)
-    add("Po hádke partner povie: „Potrebujem sa upokojiť, porozprávajme sa o hodinu.“\n"
-        "After an argument your partner says: \"I need to calm down, let's talk in an hour.\"",
-        "Red flag: vyhýba sa rozhovoru / Red flag: avoids the conversation",
-        "Red flag: takto sa manipuluje / Red flag: this is how manipulation works",
-        "Green flag: vie sa upokojiť a vráti sa k rozhovoru / Green flag: self-regulates and returns to the conversation",
-        "Neutrálne, nič to neznamená / Neutral, it means nothing",
+    add("After an argument your partner says: \"I need to calm down, let's talk in an hour.\"",
+        "Red flag: avoids the conversation",
+        "Red flag: this is how manipulation works",
+        "Green flag: self-regulates and returns to the conversation",
+        "Neutral, it means nothing",
         2);
 
-    // 3 (správne A)
-    add("Nová známa v druhom týždni povie: „Nepotrebuješ iných kamarátov, máš mňa.“\n"
-        "A new acquaintance says in week two: \"You don't need other friends, you have me.\"",
-        "Red flag: pokus o izoláciu / Red flag: an attempt to isolate you",
-        "Green flag: záleží jej na vzťahu s tebou / Green flag: she values the relationship",
-        "Green flag: je to úprimnosť / Green flag: it's sincerity",
-        "Neutrálne, sú to len emócie / Neutral, just emotions",
+    add("A new acquaintance says in week two: \"You don't need other friends, you have me.\"",
+        "Red flag: an attempt to isolate you",
+        "Green flag: she values the relationship",
+        "Green flag: it's sincerity",
+        "Neutral, just emotions",
         0);
 
-    // 4 (správne D)
-    add("Človek prizná chybu, úprimne sa ospravedlní a vysvetlí, čo urobí inak.\n"
-        "A person admits a mistake, sincerely apologizes and explains what they will do differently.",
-        "Red flag: slabosť / Red flag: weakness",
-        "Red flag: hrá o čas / Red flag: buying time",
-        "Neutrálne / Neutral",
-        "Green flag: zodpovednosť a schopnosť rásť / Green flag: responsibility and ability to grow",
+    add("A person admits a mistake, sincerely apologizes and explains what they will do differently.",
+        "Red flag: weakness",
+        "Red flag: buying time",
+        "Neutral",
+        "Green flag: responsibility and ability to grow",
         3);
 
-    // 5 (správne B)
-    add("Po dvoch týždňoch známosti: drahé darčeky, „si môj osud“, plány na spoločný život.\n"
-        "Two weeks in: expensive gifts, \"you are my destiny\", plans for a life together.",
-        "Green flag: štedrosť a vážne úmysly / Green flag: generosity and serious intentions",
-        "Red flag: love bombing, príliš rýchla intenzita / Red flag: love bombing, too-fast intensity",
-        "Green flag, ak je to úprimné / Green flag if it's sincere",
-        "Závisí od rozpočtu / Depends on the budget",
+    add("Two weeks in: expensive gifts, \"you are my destiny\", plans for a life together.",
+        "Green flag: generosity and serious intentions",
+        "Red flag: love bombing, too-fast intensity",
+        "Green flag if it's sincere",
+        "Depends on the budget",
         1);
 
-    // 6 (správne A)
-    add("Partner má vlastných priateľov a záľuby a podporuje aj tie vaše.\n"
-        "Your partner has their own friends and hobbies and supports yours too.",
-        "Green flag: zdravá samostatnosť vo dvojici / Green flag: healthy autonomy in a couple",
-        "Red flag: nevenuje vám dosť pozornosti / Red flag: doesn't give you enough attention",
-        "Red flag: nie ste pár / Red flag: you are not a couple",
-        "Neutrálne, nič to neznamená / Neutral, it means nothing",
+    add("Your partner has their own friends and hobbies and supports yours too.",
+        "Green flag: healthy autonomy in a couple",
+        "Red flag: doesn't give you enough attention",
+        "Red flag: you are not a couple",
+        "Neutral, it means nothing",
         0);
 
-    // 7 (správne C)
-    add("Pripomeniete rozhovor, ktorý určite bol. Partner odpovie: „To sa nestalo, vymýšľaš si.“\n"
-        "You mention a conversation that definitely happened. Your partner says: \"That never happened, you're making it up.\"",
-        "Green flag: len zabudol / Green flag: simply forgot",
-        "Neutrálne, stáva sa to každému / Neutral, happens to everyone",
-        "Red flag: gaslighting, nútí vás pochybovať o vlastných spomienkach / Red flag: gaslighting, makes you doubt your own memories",
-        "Green flag: bráni svoj postoj / Green flag: defends their position",
+    add("You mention a conversation that definitely happened. Your partner says: \"That never happened, you're making it up.\"",
+        "Green flag: simply forgot",
+        "Neutral, happens to everyone",
+        "Red flag: gaslighting, makes you doubt your own memories",
+        "Green flag: defends their position",
         2);
 
-    // 8 (správne D)
-    add("Partner sa nikdy nehádá a vždy so všetkým súhlasí.\n"
-        "Your partner never argues and always agrees with everything.",
-        "Green flag: dokonalá harmónia / Green flag: perfect harmony",
-        "Red flag: vždy je to znak manipulácie / Red flag: it's always a sign of manipulation",
-        "Green flag: je veľmi emocionálne zrelý / Green flag: is very emotionally mature",
-        "Môže byť red flag: potláčanie vlastných potrieb a vyhýbanie sa konfliktom / Can be a red flag: suppressing own needs and avoiding conflict",
+    add("Your partner never argues and always agrees with everything.",
+        "Green flag: perfect harmony",
+        "Red flag: it's always a sign of manipulation",
+        "Green flag: is very emotionally mature",
+        "Can be a red flag: suppressing own needs and avoiding conflict",
         3);
 
-    // 9 (správne B)
-    add("Po ťažkom týždni partner povie: „Potrebujem večer osamote, zajtra ti poviem, ako sa mám.“\n"
-        "After a hard week your partner says: \"I need an evening alone, tomorrow I'll tell you how I'm doing.\"",
-        "Red flag: odháňa vás / Red flag: pushes you away",
-        "Green flag: jasne povie, čo potrebuje, a sľúbi, že sa ozve / Green flag: clearly states a need and promises to reconnect",
-        "Red flag: každá túžba byť sám škodí vzťahu / Red flag: any wish to be alone harms the relationship",
-        "Neutrálne, závisí od nálady / Neutral, depends on mood",
+    add("After a hard week your partner says: \"I need an evening alone, tomorrow I'll tell you how I'm doing.\"",
+        "Red flag: pushes you away",
+        "Green flag: clearly states a need and promises to reconnect",
+        "Red flag: any wish to be alone harms the relationship",
+        "Neutral, depends on mood",
         1);
 
-    // 10 (správne C)
-    add("Partner občas žiarli a úprimne to povie, ale nič nezakazuje ani nekontroluje.\n"
-        "Your partner sometimes feels jealous and says so honestly, but forbids and controls nothing.",
-        "Red flag: žiarlivosť je vždy varovný signál / Red flag: jealousy is always a warning sign",
-        "Green flag: žiarlivosť dokazuje skutočnú lásku / Green flag: jealousy proves true love",
-        "Žiarlivosť je normálna emócia, red flag začína pri kontrole / Jealousy is a normal emotion, the red flag starts with control",
-        "Red flag: chce vedieť všetko o vašom živote / Red flag: wants to know everything about your life",
+    add("Your partner sometimes feels jealous and says so honestly, but forbids and controls nothing.",
+        "Red flag: jealousy is always a warning sign",
+        "Green flag: jealousy proves true love",
+        "Jealousy is a normal emotion; the red flag starts with control",
+        "Red flag: wants to know everything about your life",
         2);
 }
 
