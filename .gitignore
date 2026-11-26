@@ -1,0 +1,7 @@
+.vs/
+build/
+x64/
+*.user
+*.suo
+CMakeFiles/
+CMakeCache.txt
