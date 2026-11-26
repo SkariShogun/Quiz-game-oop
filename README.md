@@ -9,3 +9,5 @@ This quiz game, "Are you a green flag or a red flag in relationships?", is based
 ## Slovenčina
 
 Táto kvízová hra na tému „Si vo vzťahu green, alebo red flag?“ vychádza z témy, ktorá sa šíri internetom. Požiadala som umelú inteligenciu, aby vygenerovala otázky na základe článkov, ktoré uverejnili psychológovia. Kvíz si však môžete prejsť aj len tak, pre zábavu: nie je 100 % presný a nehovorí o tom, či ste dobrým, alebo zlým človekom.
+
+# Khrystyna Vinichuk 
